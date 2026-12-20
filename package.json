@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Technical diving tools: best mix, MOD against oxygen, narcosis and density together, real-gas blending, and consumption planning. Offline-capable PWA.",
-  "license": "GPL-3.0-only",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/SerRodneyRich/Diveblendr.git"
