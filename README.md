@@ -246,9 +246,7 @@ is reintroduced.
 
 ## Licence and attribution
 
-[GNU General Public License v3.0](LICENSE). Free to use, study, modify and fork;
-any derivative must also be GPL-3.0. Commercial use without releasing source is not
-permitted.
+See License.
 
 [`NOTICE.md`](NOTICE.md) credits the work this stands on: **DecoTengu** (Artur
 Wroblewski, GPL-3.0) as the deco engine's port source, **Erik Baker**'s papers on
@@ -263,9 +261,7 @@ validation oracle — comparing outputs — but not as a source of code.
 
 ## On how this was built
 
-DiveBlendr is written by its maintainer working with Claude (Anthropic's AI
-assistant). That is stated plainly because you should know how a tool you might
-trust underwater was made.
+DiveBlendr is written by its maintainer working with local AI tools to include Qwen4. That is stated plainly because you should know how a tool you might trust underwater was made.
 
 What matters is not who typed a line but whether it is right, and whether you can
 check it. So: every constant cites a source, every calculation has tests, the tests

@@ -39,6 +39,11 @@ interface Release {
  */
 const releases: Release[] = [
   {
+    date: '2026-12-20',
+    summary: 'DiveBlendr is now open source under MIT-NC.',
+    type: 'feature',
+  },
+  {
     // Set to the merge date when v2 actually ships.
     date: '2026-08-21',
     summary:

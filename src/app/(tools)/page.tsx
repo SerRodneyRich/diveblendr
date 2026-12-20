@@ -98,7 +98,7 @@ export default function Home() {
 
       <footer className="mx-auto mt-8 flex max-w-3xl flex-wrap items-center justify-center gap-x-6 gap-y-2 border-t border-border pt-6 text-center text-sm text-text-muted">
         <p>
-          GPL-3.0. Built by a technical diver, with AI, and open to audit — see the{' '}
+          MIT-NC. Built by a technical diver, with AI, and open to audit — see the{' '}
           <a
             href={`${REPO}/blob/main/NOTICE.md`}
             target="_blank"

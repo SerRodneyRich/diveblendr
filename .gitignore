@@ -29,7 +29,7 @@ debug*.cjs
 # webshot CLI breakpoint captures — tool output, regenerated on demand
 webshot-sizes/
 
-# Agent working files. CLAUDE.md is instructions for AI assistants working on
+# Agent working files. .md is instructions for AI assistants working on
 # this repo, not documentation for contributors — CONTRIBUTING.md and the
 # docs/plans/ specs are the human-facing versions. Listed explicitly rather
 # than relying on `.claude/` matching it, which only happens to work because

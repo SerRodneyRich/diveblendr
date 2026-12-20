@@ -81,7 +81,7 @@ corresponding entries in `node_modules` for the full set and their terms.
 ## How this software was built
 
 DiveBlendr is written by its maintainer — a JJ-CCR / TDI MOD 2 technical diver — **together
-with AI**, specifically Anthropic's Claude (Fable and Opus models). This is stated openly
+with AI**, previously Anthropic's Claude (Fable and Opus models) and now with local AI on Qwen4. This is stated openly
 because divers deserve to know the provenance of a tool they plan life-support gas with.
 
 Provenance is not a substitute for verification, in either direction: human-written dive
@@ -95,6 +95,6 @@ to audit. If you find an error, please open an issue; that is what open source i
 
 Several commercial dive-planning apps are built on exactly this same freely published
 science and then sold. That is legally permitted for the underlying science, and it is
-not what this project does. DiveBlendr is free, open source, and GPL-3.0 — if you
+not what this project does. DiveBlendr is free, open source, and MIT-NC — if you
 distribute a modified version, you must pass the same freedom on. Safety tooling should
 be free.
